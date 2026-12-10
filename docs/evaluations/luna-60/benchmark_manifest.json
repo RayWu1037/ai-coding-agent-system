@@ -1,0 +1,1140 @@
+{
+  "version": "luna-60-v1",
+  "tasks": [
+    {
+      "id": "P01",
+      "category": "syntax",
+      "difficulty": "easy",
+      "function": "add_fee",
+      "contract": "Return amount + fee for two integers.",
+      "broken": "def add_fee(amount, fee)\n    return amount + fee\n",
+      "example": [
+        [
+          2,
+          3
+        ],
+        5
+      ]
+    },
+    {
+      "id": "P02",
+      "category": "boundary",
+      "difficulty": "easy",
+      "function": "take_prefix",
+      "contract": "Return up to the first n elements of a list. Return [] for n <= 0.",
+      "broken": "def take_prefix(items, n):\n    return items[:n-1]\n",
+      "example": [
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "P03",
+      "category": "logic",
+      "difficulty": "easy",
+      "function": "is_between",
+      "contract": "Return whether x is within the inclusive bounds lo and hi, with lo <= hi.",
+      "broken": "def is_between(x, lo, hi):\n    return x >= lo or x <= hi\n",
+      "example": [
+        [
+          10,
+          1,
+          4
+        ],
+        false
+      ]
+    },
+    {
+      "id": "P04",
+      "category": "runtime",
+      "difficulty": "easy",
+      "function": "mean_or_none",
+      "contract": "Return arithmetic mean of a list of integers, or None when empty.",
+      "broken": "def mean_or_none(values):\n    return sum(values) / len(values)\n",
+      "example": [
+        [
+          [
+            2,
+            3
+          ]
+        ],
+        2.5
+      ]
+    },
+    {
+      "id": "P05",
+      "category": "algorithm",
+      "difficulty": "medium",
+      "function": "stable_unique",
+      "contract": "Remove repeated integers, preserving order of first occurrence.",
+      "broken": "def stable_unique(values):\n    return sorted(set(values))\n",
+      "example": [
+        [
+          [
+            3,
+            1,
+            3
+          ]
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "P06",
+      "category": "regression",
+      "difficulty": "easy",
+      "function": "count_active",
+      "contract": "Count records whose 'active' value is exactly True. Missing keys and other truthy values count as inactive.",
+      "broken": "def count_active(records):\n    return sum(1 for record in records if record.get('active'))\n",
+      "example": [
+        [
+          [
+            {
+              "active": 1
+            },
+            {
+              "active": true
+            }
+          ]
+        ],
+        1
+      ]
+    },
+    {
+      "id": "P07",
+      "category": "syntax",
+      "difficulty": "easy",
+      "function": "discounted",
+      "contract": "Return price minus discount, with a minimum result of zero.",
+      "broken": "def discounted(price, discount):\n    if discount >= price\n        return 0\n    return price - discount\n",
+      "example": [
+        [
+          10,
+          3
+        ],
+        7
+      ]
+    },
+    {
+      "id": "P08",
+      "category": "boundary",
+      "difficulty": "easy",
+      "function": "rotate_left",
+      "contract": "Rotate a list left by any signed integer k, wrapping positions. An empty list returns [].",
+      "broken": "def rotate_left(items, k):\n    return items[k:] + items[:k]\n",
+      "example": [
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          4
+        ],
+        [
+          2,
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "P09",
+      "category": "logic",
+      "difficulty": "easy",
+      "function": "even_total",
+      "contract": "Return the sum of even integers in the input list, including negative even integers.",
+      "broken": "def even_total(values):\n    return sum(n for n in values if n % 2)\n",
+      "example": [
+        [
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        6
+      ]
+    },
+    {
+      "id": "P10",
+      "category": "runtime",
+      "difficulty": "easy",
+      "function": "read_label",
+      "contract": "Return the value at mapping['label'], or the supplied default only when the key is missing.",
+      "broken": "def read_label(mapping, default):\n    return mapping['label']\n",
+      "example": [
+        [
+          {},
+          "n/a"
+        ],
+        "n/a"
+      ]
+    },
+    {
+      "id": "P11",
+      "category": "algorithm",
+      "difficulty": "medium",
+      "function": "longest_streak",
+      "contract": "Return the length of the longest contiguous run of equal integers. Return 0 for an empty list.",
+      "broken": "def longest_streak(values):\n    return max((values.count(x) for x in values), default=0)\n",
+      "example": [
+        [
+          [
+            1,
+            2,
+            1,
+            2,
+            1
+          ]
+        ],
+        1
+      ]
+    },
+    {
+      "id": "P12",
+      "category": "regression",
+      "difficulty": "easy",
+      "function": "parse_switch",
+      "contract": "Strip surrounding whitespace and compare case-insensitively. Return True for 'on' or 'yes', False for 'off' or 'no' and None for anything else.",
+      "broken": "def parse_switch(text):\n    return {'on': True, 'off': False}.get(text.strip().lower())\n",
+      "example": [
+        [
+          " YES "
+        ],
+        true
+      ]
+    },
+    {
+      "id": "P13",
+      "category": "syntax",
+      "difficulty": "easy",
+      "function": "negate_all",
+      "contract": "Negate every integer in the list.",
+      "broken": "def negate_all(a):\n    return [-x for x in a\n",
+      "example": [
+        [
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          -1,
+          -2
+        ]
+      ]
+    },
+    {
+      "id": "P14",
+      "category": "syntax",
+      "difficulty": "easy",
+      "function": "suffix_zero",
+      "contract": "Return a copy of a with one zero appended.",
+      "broken": "def suffix_zero(a):\n    return a + (0]\n",
+      "example": [
+        [
+          [
+            1
+          ]
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "P15",
+      "category": "syntax",
+      "difficulty": "medium",
+      "function": "stepped_sum",
+      "contract": "Sum elements at indices 0,k,2k and so on. Return zero for k <= 0.",
+      "broken": "def stepped_sum(a,k):\n    return sum(a[::k))\n",
+      "example": [
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          2
+        ],
+        4
+      ]
+    },
+    {
+      "id": "P16",
+      "category": "syntax",
+      "difficulty": "medium",
+      "function": "reverse_words",
+      "contract": "Split on whitespace, reverse the words and join with a single space.",
+      "broken": "def reverse_words(s):\n    return ' '.join(reversed(s.split())\n",
+      "example": [
+        [
+          "a b"
+        ],
+        "b a"
+      ]
+    },
+    {
+      "id": "P17",
+      "category": "syntax",
+      "difficulty": "medium",
+      "function": "unique_names",
+      "contract": "Trim each string and remove empty entries and exact duplicates, preserving first occurrence.",
+      "broken": "def unique_names(a):\n    return list(dict.fromkeys(x.strip() for x in a if x.strip()]\n",
+      "example": [
+        [
+          [
+            " x ",
+            "x"
+          ]
+        ],
+        [
+          "x"
+        ]
+      ]
+    },
+    {
+      "id": "P18",
+      "category": "syntax",
+      "difficulty": "hard",
+      "function": "expand_runs",
+      "contract": "Expand comma-separated item:count segments. Item is one ASCII letter, count is a positive ASCII decimal integer. Return None if invalid, limit is negative, or expanded length exceeds limit. Empty string gives empty output for nonnegative limit.",
+      "broken": "def expand_runs(s,limit):\n    return ''.join(k*int(v) for k,v in (p.split(':') for p in s.split(','))\n",
+      "example": [
+        [
+          "a:2,b:1",
+          3
+        ],
+        "aab"
+      ]
+    },
+    {
+      "id": "P19",
+      "category": "syntax",
+      "difficulty": "hard",
+      "function": "quoted_parts",
+      "contract": "Split on commas outside double quotes. Remove quote delimiters, preserving whitespace and empty fields. In quotes, two adjacent quotes represent one literal quote. Return None for an unclosed quote.",
+      "broken": "def quoted_parts(s):\n    return [x.strip('\"') for x in s.split(',')\n",
+      "example": [
+        [
+          "a,b"
+        ],
+        [
+          "a",
+          "b"
+        ]
+      ]
+    },
+    {
+      "id": "P20",
+      "category": "syntax",
+      "difficulty": "hard",
+      "function": "nest_sum",
+      "contract": "Sum integers at each depth of nested lists. Direct elements are depth 0. Include intervening zero levels and omit trailing levels with no integers.",
+      "broken": "def nest_sum(a):\n    return [sum(a)\n",
+      "example": [
+        [
+          [
+            1,
+            [
+              2,
+              3
+            ]
+          ]
+        ],
+        [
+          1,
+          5
+        ]
+      ]
+    },
+    {
+      "id": "P21",
+      "category": "boundary",
+      "difficulty": "easy",
+      "function": "last_or_none",
+      "contract": "Get last value; return None for empty list.",
+      "broken": "def last_or_none(a):\n    return a[-1]\n",
+      "example": [
+        [
+          [
+            1
+          ]
+        ],
+        1
+      ]
+    },
+    {
+      "id": "P22",
+      "category": "boundary",
+      "difficulty": "medium",
+      "function": "overlap_count",
+      "contract": "Return number of integers in the intersection of inclusive intervals [a,b] and [c,d]. Bounds are ordered.",
+      "broken": "def overlap_count(a,b,c,d):\n    return max(0,min(b,d)-max(a,c))\n",
+      "example": [
+        [
+          1,
+          3,
+          2,
+          4
+        ],
+        2
+      ]
+    },
+    {
+      "id": "P23",
+      "category": "boundary",
+      "difficulty": "medium",
+      "function": "chunked",
+      "contract": "Split into list chunks of size n, keeping the last short chunk. For n<=0 return [].",
+      "broken": "def chunked(a,n):\n    return [a[i:i+n] for i in range(0,len(a)-n,n)]\n",
+      "example": [
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            3
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "P24",
+      "category": "boundary",
+      "difficulty": "medium",
+      "function": "wrap_index",
+      "contract": "Return the wrapped index in [0,n). Return None for n<=0.",
+      "broken": "def wrap_index(i,n):\n    return i%n if n>1 else None\n",
+      "example": [
+        [
+          7,
+          3
+        ],
+        1
+      ]
+    },
+    {
+      "id": "P25",
+      "category": "boundary",
+      "difficulty": "medium",
+      "function": "clip_slice",
+      "contract": "Clamp start and exclusive stop independently to [0,len(a)] and return that slice. Negative indices do not wrap.",
+      "broken": "def clip_slice(a,start,stop):\n    return a[start:stop]\n",
+      "example": [
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "P26",
+      "category": "boundary",
+      "difficulty": "hard",
+      "function": "insert_span",
+      "contract": "Insert a closed interval into sorted non-overlapping closed intervals. Merge overlaps including shared endpoints but not merely adjacent integers.",
+      "broken": "def insert_span(spans,item):\n    out=[]\n    for a,b in sorted(spans+[item]):\n        if out and a<out[-1][1]: out[-1][1]=max(b,out[-1][1])\n        else: out.append([a,b])\n    return out\n",
+      "example": [
+        [
+          [],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "P27",
+      "category": "boundary",
+      "difficulty": "hard",
+      "function": "sample_at",
+      "contract": "Linearly interpolate samples at sorted distinct x coordinates. Outside range clamp to endpoints. Empty list returns None.",
+      "broken": "def sample_at(a,t):\n    if not a: return None\n    for (x,y),(z,w) in zip(a,a[1:]):\n        if x<=t<z: return y + (w-y)*(t-x)//(z-x)\n    return a[-1][1]\n",
+      "example": [
+        [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              8
+            ]
+          ],
+          2
+        ],
+        4
+      ]
+    },
+    {
+      "id": "P28",
+      "category": "boundary",
+      "difficulty": "hard",
+      "function": "window_max",
+      "contract": "Return maxima for all contiguous full windows of width k. Invalid width returns []. Aim for linear time.",
+      "broken": "def window_max(a,k):\n    return [max(a[i:i+k]) for i in range(len(a)-k)]\n",
+      "example": [
+        [
+          [
+            1,
+            3,
+            2
+          ],
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "P29",
+      "category": "logic",
+      "difficulty": "easy",
+      "function": "outside",
+      "contract": "Return true if x is strictly outside the inclusive interval.",
+      "broken": "def outside(x,l,h):\n    return l<x<h\n",
+      "example": [
+        [
+          0,
+          1,
+          5
+        ],
+        true
+      ]
+    },
+    {
+      "id": "P30",
+      "category": "logic",
+      "difficulty": "medium",
+      "function": "xor_prefix",
+      "contract": "Return the running bitwise XOR after each integer.",
+      "broken": "def xor_prefix(a):\n    out=[]\n    r=0\n    for x in a:\n        r|=x\n        out.append(r)\n    return out\n",
+      "example": [
+        [
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "P31",
+      "category": "logic",
+      "difficulty": "medium",
+      "function": "all_equal",
+      "contract": "Return true when all elements are equal, including empty list.",
+      "broken": "def all_equal(a):\n    return len(set(a))==1\n",
+      "example": [
+        [
+          [
+            1,
+            1
+          ]
+        ],
+        true
+      ]
+    },
+    {
+      "id": "P32",
+      "category": "logic",
+      "difficulty": "medium",
+      "function": "contains_subsequence",
+      "contract": "Return whether b is an ordered subsequence of a (gaps allowed).",
+      "broken": "def contains_subsequence(a,b):\n    return all(x in a for x in b)\n",
+      "example": [
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        true
+      ]
+    },
+    {
+      "id": "P33",
+      "category": "logic",
+      "difficulty": "medium",
+      "function": "nondecreasing",
+      "contract": "True if adjacent values never decrease.",
+      "broken": "def nondecreasing(a):\n    return all(x<y for x,y in zip(a,a[1:]))\n",
+      "example": [
+        [
+          [
+            1,
+            2
+          ]
+        ],
+        true
+      ]
+    },
+    {
+      "id": "P34",
+      "category": "logic",
+      "difficulty": "hard",
+      "function": "majority_by_key",
+      "contract": "If a string appears strictly more than half the time, return it; otherwise None. Matching is case-insensitive using casefold(), and output is the first original spelling of the winning key.",
+      "broken": "def majority_by_key(a):\n    from collections import Counter\n    return Counter(a).most_common(1)[0][0] if a else None\n",
+      "example": [
+        [
+          [
+            "z",
+            "z",
+            "a"
+          ]
+        ],
+        "z"
+      ]
+    },
+    {
+      "id": "P35",
+      "category": "logic",
+      "difficulty": "hard",
+      "function": "policy_match",
+      "contract": "Rules are [prefix,bool]. Choose longest matching prefix, ties use last rule. Return false if no match. Empty prefix matches any word.",
+      "broken": "def policy_match(rules,word):\n    return next((v for p,v in rules if word.startswith(p)),False)\n",
+      "example": [
+        [
+          [
+            [
+              "a",
+              true
+            ]
+          ],
+          "abc"
+        ],
+        true
+      ]
+    },
+    {
+      "id": "P36",
+      "category": "logic",
+      "difficulty": "hard",
+      "function": "balanced_wildcard",
+      "contract": "Input contains only (, ), and *. Each * may represent (, ), or empty. Return whether some interpretation is balanced.",
+      "broken": "def balanced_wildcard(s):\n    return s.count('(')==s.count(')')\n",
+      "example": [
+        [
+          "()"
+        ],
+        true
+      ]
+    },
+    {
+      "id": "P37",
+      "category": "algorithm",
+      "difficulty": "easy",
+      "function": "min_adjacent_gap",
+      "contract": "Return minimum absolute adjacent difference, None with fewer than two values.",
+      "broken": "def min_adjacent_gap(a):\n    return min(b-a for a,b in zip(a,a[1:]))\n",
+      "example": [
+        [
+          [
+            1,
+            4
+          ]
+        ],
+        3
+      ]
+    },
+    {
+      "id": "P38",
+      "category": "algorithm",
+      "difficulty": "easy",
+      "function": "dedup_adjacent",
+      "contract": "Collapse consecutive equal values, retaining nonconsecutive repeats.",
+      "broken": "def dedup_adjacent(a):\n    return list(dict.fromkeys(a))\n",
+      "example": [
+        [
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "P39",
+      "category": "algorithm",
+      "difficulty": "easy",
+      "function": "lcm_zero",
+      "contract": "Return nonnegative least common multiple of two integers, zero if either is zero.",
+      "broken": "def lcm_zero(a,b):\n    from math import gcd\n    return a*b//gcd(a,b)\n",
+      "example": [
+        [
+          6,
+          8
+        ],
+        24
+      ]
+    },
+    {
+      "id": "P40",
+      "category": "algorithm",
+      "difficulty": "medium",
+      "function": "first_two_sum",
+      "contract": "Return [i,j], i<j, with a[i]+a[j]==target. Choose smallest j and then smallest i. None if impossible.",
+      "broken": "def first_two_sum(a,target):\n    for i,x in enumerate(a):\n        for j in range(i+1,len(a)):\n            if x+a[j]==target: return [i,j]\n    return None\n",
+      "example": [
+        [
+          [
+            2,
+            7
+          ],
+          9
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "P41",
+      "category": "algorithm",
+      "difficulty": "hard",
+      "function": "count_inversions",
+      "contract": "Count pairs of indices i<j with a[i]>a[j], with duplicates not counted as inversions. O(n log n) is expected.",
+      "broken": "def count_inversions(a):\n    return sum(x>=y for i,x in enumerate(a) for y in a[i+1:])\n",
+      "example": [
+        [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        2
+      ]
+    },
+    {
+      "id": "P42",
+      "category": "algorithm",
+      "difficulty": "hard",
+      "function": "shortest_weighted",
+      "contract": "Edges [u,v,w] are directed, with nonnegative integer weights. Return minimum total weight, or None when unreachable. Start equals end costs zero.",
+      "broken": "def shortest_weighted(edges,start,end):\n    for u,v,w in edges:\n        if (u,v)==(start,end): return w\n    return None\n",
+      "example": [
+        [
+          [
+            [
+              "a",
+              "b",
+              1
+            ]
+          ],
+          "a",
+          "b"
+        ],
+        1
+      ]
+    },
+    {
+      "id": "P43",
+      "category": "algorithm",
+      "difficulty": "hard",
+      "function": "median_two_sorted",
+      "contract": "Return the numeric median of two sorted integer lists; None if both empty. Use O(log(min(len(a),len(b))+1)) time.",
+      "broken": "def median_two_sorted(a,b):\n    c=a+b\n    return c[len(c)//2] if c else None\n",
+      "example": [
+        [
+          [
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        2
+      ]
+    },
+    {
+      "id": "P44",
+      "category": "algorithm",
+      "difficulty": "hard",
+      "function": "weighted_intervals",
+      "contract": "Each job is [start,end,value] and start<end. Maximize sum of values over mutually compatible jobs. End equal to next start is compatible. You may skip all jobs.",
+      "broken": "def weighted_intervals(jobs):\n    return sum(v for _,_,v in jobs if v>0)\n",
+      "example": [
+        [
+          [
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              2,
+              4,
+              4
+            ]
+          ]
+        ],
+        7
+      ]
+    },
+    {
+      "id": "P45",
+      "category": "runtime",
+      "difficulty": "easy",
+      "function": "ratio_or_none",
+      "contract": "Return a / b, or None if b is zero.",
+      "broken": "def ratio_or_none(a,b):\n    return a/b\n",
+      "example": [
+        [
+          5,
+          2
+        ],
+        2.5
+      ]
+    },
+    {
+      "id": "P46",
+      "category": "runtime",
+      "difficulty": "medium",
+      "function": "get_nested",
+      "contract": "Follow dictionary keys in path; return default on missing key or non-dictionary intermediate. Empty path returns d.",
+      "broken": "def get_nested(d,path,default):\n    for k in path: d=d[k]\n    return d\n",
+      "example": [
+        [
+          {
+            "a": {
+              "b": 1
+            }
+          },
+          [
+            "a",
+            "b"
+          ],
+          0
+        ],
+        1
+      ]
+    },
+    {
+      "id": "P47",
+      "category": "runtime",
+      "difficulty": "medium",
+      "function": "safe_decimals",
+      "contract": "Convert ASCII signed base-10 integer strings. Skip invalid entries, stripping surrounding whitespace first.",
+      "broken": "def safe_decimals(a):\n    return [int(s) for s in a]\n",
+      "example": [
+        [
+          [
+            "1",
+            " -3 "
+          ]
+        ],
+        [
+          1,
+          -3
+        ]
+      ]
+    },
+    {
+      "id": "P48",
+      "category": "runtime",
+      "difficulty": "medium",
+      "function": "mean_mapped",
+      "contract": "Average numeric values of key k in dict entries. Skip missing values, non-numbers and booleans. Return None if no numbers.",
+      "broken": "def mean_mapped(a,k):\n    return sum(x[k] for x in a)/len(a)\n",
+      "example": [
+        [
+          [
+            {
+              "v": 2
+            },
+            {
+              "v": 4
+            }
+          ],
+          "v"
+        ],
+        3
+      ]
+    },
+    {
+      "id": "P49",
+      "category": "runtime",
+      "difficulty": "medium",
+      "function": "pairs_lookup",
+      "contract": "Build mapping from pairs (last wins) and return values for keys, with None for missing keys.",
+      "broken": "def pairs_lookup(pairs,keys):\n    d=dict(pairs)\n    return [d[k] for k in keys]\n",
+      "example": [
+        [
+          [
+            [
+              "a",
+              1
+            ]
+          ],
+          [
+            "a"
+          ]
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "id": "P50",
+      "category": "runtime",
+      "difficulty": "hard",
+      "function": "decimal_eval",
+      "contract": "Evaluate a flat string of nonnegative ASCII decimal integers and binary + or * with normal precedence. ASCII spaces are allowed between tokens, not inside numbers. Return None for invalid expressions. Do not use eval.",
+      "broken": "def decimal_eval(s):\n    a,b=s.split('+')\n    return int(a)+int(b)\n",
+      "example": [
+        [
+          "1+2"
+        ],
+        3
+      ]
+    },
+    {
+      "id": "P51",
+      "category": "runtime",
+      "difficulty": "hard",
+      "function": "dependency_order",
+      "contract": "Each pair is [node, dependency], where None means no dependency. Return lexicographically smallest topological order including both sides. Ignore duplicate edges. Return None for cycles.",
+      "broken": "def dependency_order(pairs):\n    return sorted(set(x for p in pairs for x in p))\n",
+      "example": [
+        [
+          [
+            [
+              "b",
+              "a"
+            ]
+          ]
+        ],
+        [
+          "a",
+          "b"
+        ]
+      ]
+    },
+    {
+      "id": "P52",
+      "category": "runtime",
+      "difficulty": "hard",
+      "function": "evaluate_cells",
+      "contract": "Dictionary values are integers or strings beginning with @ to reference another key. Resolve key to integer, or None on missing reference, cycle, or invalid value.",
+      "broken": "def evaluate_cells(cells,key):\n    value=cells[key]\n    return cells[value[1:]] if isinstance(value,str) else value\n",
+      "example": [
+        [
+          {
+            "a": "@b",
+            "b": 1
+          },
+          "a"
+        ],
+        1
+      ]
+    },
+    {
+      "id": "P53",
+      "category": "regression",
+      "difficulty": "easy",
+      "function": "render_flag",
+      "contract": "Return 'yes' for True only, 'no' for False only, else 'unknown'.",
+      "broken": "def render_flag(v):\n    return 'yes' if v else 'no'\n",
+      "example": [
+        [
+          true
+        ],
+        "yes"
+      ]
+    },
+    {
+      "id": "P54",
+      "category": "regression",
+      "difficulty": "medium",
+      "function": "name_key",
+      "contract": "Trim, replace every run of whitespace by one space, then casefold.",
+      "broken": "def name_key(s):\n    return s.lower()\n",
+      "example": [
+        [
+          "ALPHA"
+        ],
+        "alpha"
+      ]
+    },
+    {
+      "id": "P55",
+      "category": "regression",
+      "difficulty": "medium",
+      "function": "merge_preferences",
+      "contract": "Return a new dictionary: start with a, apply b, treating None in b as delete. Existing None values in a are preserved unless overridden.",
+      "broken": "def merge_preferences(a,b):\n    return dict(a,**b)\n",
+      "example": [
+        [
+          {
+            "x": 1
+          },
+          {
+            "x": 2
+          }
+        ],
+        {
+          "x": 2
+        }
+      ]
+    },
+    {
+      "id": "P56",
+      "category": "regression",
+      "difficulty": "medium",
+      "function": "remove_prefix_once",
+      "contract": "Remove p only if it is an exact prefix, and at most once.",
+      "broken": "def remove_prefix_once(s,p):\n    return s.lstrip(p)\n",
+      "example": [
+        [
+          "abc123",
+          "abc"
+        ],
+        "123"
+      ]
+    },
+    {
+      "id": "P57",
+      "category": "regression",
+      "difficulty": "medium",
+      "function": "normalize_lf",
+      "contract": "Convert CRLF and lone CR into LF; preserve all other characters and final newlines.",
+      "broken": "def normalize_lf(s):\n    return s.replace('\\r','\\n')\n",
+      "example": [
+        [
+          "a\rb"
+        ],
+        "a\nb"
+      ]
+    },
+    {
+      "id": "P58",
+      "category": "regression",
+      "difficulty": "hard",
+      "function": "rename_chain",
+      "contract": "Follow a mapping of string renames until a name maps to itself or is absent; then return it. For a cycle of length greater than one, return the lexicographically smallest cycle member, excluding any prefix leading into it.",
+      "broken": "def rename_chain(table,name):\n    return table.get(name,name)\n",
+      "example": [
+        [
+          {
+            "a": "b"
+          },
+          "a"
+        ],
+        "b"
+      ]
+    },
+    {
+      "id": "P59",
+      "category": "regression",
+      "difficulty": "hard",
+      "function": "template_scan",
+      "contract": "Replace {name} with values[name] for a known ASCII identifier of letters and underscores followed by letters, underscores, or digits. Unknown placeholders and unmatched braces stay literal. {{ and }} each emit a single literal brace and take precedence over replacements. Never reprocess emitted text.",
+      "broken": "def template_scan(s,values):\n    for key,value in values.items(): s=s.replace('{'+key+'}',value)\n    return s\n",
+      "example": [
+        [
+          "Hi {x}",
+          {
+            "x": "Z"
+          }
+        ],
+        "Hi Z"
+      ]
+    },
+    {
+      "id": "P60",
+      "category": "regression",
+      "difficulty": "hard",
+      "function": "group_timestamps",
+      "contract": "Events [name,time] may be unsorted. Return a dict name -> sorted list of sessions, each [first,last,count]. Consecutive events for a name join iff their gap is at most gap. Duplicates count.",
+      "broken": "def group_timestamps(events,gap):\n    out={}\n    for name,t in sorted(events):\n        items=out.setdefault(name,[])\n        if items and t-items[-1][1]<gap:\n            items[-1][1]=t\n            items[-1][2]+=1\n        else: items.append([t,t,1])\n    return out\n",
+      "example": [
+        [
+          [
+            [
+              "a",
+              0
+            ],
+            [
+              "a",
+              1
+            ]
+          ],
+          2
+        ],
+        {
+          "a": [
+            [
+              0,
+              1,
+              2
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

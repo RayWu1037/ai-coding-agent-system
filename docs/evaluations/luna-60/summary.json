@@ -1,0 +1,475 @@
+{
+  "round_1": {
+    "attempts": 60,
+    "passed": 58,
+    "rate": 0.9666666666666667,
+    "hidden_passed": 296,
+    "hidden_executed": 300,
+    "call_total_seconds": 321.497,
+    "call_mean_seconds": 5.358,
+    "call_median_seconds": 4.171,
+    "call_max_seconds": 14.89,
+    "grading_total_seconds": 49.642,
+    "inputs": 660582,
+    "outputs": 6516,
+    "cached_inputs": 435456,
+    "usage_unreported": 0,
+    "reasons": {
+      "hidden_wrong_answer": 2
+    }
+  },
+  "round_2": {
+    "attempts": 60,
+    "passed": 57,
+    "rate": 0.95,
+    "hidden_passed": 296,
+    "hidden_executed": 300,
+    "call_total_seconds": 300.458,
+    "call_mean_seconds": 5.008,
+    "call_median_seconds": 4.375,
+    "call_max_seconds": 14.297,
+    "grading_total_seconds": 48.384,
+    "inputs": 660600,
+    "outputs": 6566,
+    "cached_inputs": 515712,
+    "usage_unreported": 0,
+    "reasons": {
+      "public_wrong_answer": 2,
+      "hidden_wrong_answer": 1
+    }
+  },
+  "combined": {
+    "attempts": 120,
+    "passed": 115,
+    "rate": 0.9583333333333334,
+    "hidden_passed": 592,
+    "hidden_executed": 600,
+    "call_total_seconds": 621.955,
+    "call_mean_seconds": 5.183,
+    "call_median_seconds": 4.32,
+    "call_max_seconds": 14.89,
+    "grading_total_seconds": 98.026,
+    "inputs": 1321182,
+    "outputs": 13082,
+    "cached_inputs": 951168,
+    "usage_unreported": 0,
+    "reasons": {
+      "hidden_wrong_answer": 3,
+      "public_wrong_answer": 2
+    }
+  },
+  "pairing": {
+    "both_pass": 55,
+    "first_only": 3,
+    "second_only": 2,
+    "neither_pass": 0
+  },
+  "strata": {
+    "difficulty": {
+      "easy": [
+        {
+          "attempts": 19,
+          "passed": 19,
+          "rate": 1.0,
+          "hidden_passed": 95,
+          "hidden_executed": 95,
+          "call_total_seconds": 80.14,
+          "call_mean_seconds": 4.218,
+          "call_median_seconds": 3.484,
+          "call_max_seconds": 13.203,
+          "grading_total_seconds": 15.548,
+          "inputs": 208902,
+          "outputs": 958,
+          "cached_inputs": 157056,
+          "usage_unreported": 0,
+          "reasons": {}
+        },
+        {
+          "attempts": 19,
+          "passed": 18,
+          "rate": 0.9473684210526315,
+          "hidden_passed": 94,
+          "hidden_executed": 95,
+          "call_total_seconds": 73.048,
+          "call_mean_seconds": 3.845,
+          "call_median_seconds": 3.625,
+          "call_max_seconds": 5.36,
+          "grading_total_seconds": 15.06,
+          "inputs": 208914,
+          "outputs": 993,
+          "cached_inputs": 171904,
+          "usage_unreported": 0,
+          "reasons": {
+            "public_wrong_answer": 1
+          }
+        }
+      ],
+      "hard": [
+        {
+          "attempts": 19,
+          "passed": 17,
+          "rate": 0.8947368421052632,
+          "hidden_passed": 91,
+          "hidden_executed": 95,
+          "call_total_seconds": 144.044,
+          "call_mean_seconds": 7.581,
+          "call_median_seconds": 7.281,
+          "call_max_seconds": 14.89,
+          "grading_total_seconds": 15.625,
+          "inputs": 209584,
+          "outputs": 4131,
+          "cached_inputs": 111232,
+          "usage_unreported": 0,
+          "reasons": {
+            "hidden_wrong_answer": 2
+          }
+        },
+        {
+          "attempts": 19,
+          "passed": 17,
+          "rate": 0.8947368421052632,
+          "hidden_passed": 92,
+          "hidden_executed": 95,
+          "call_total_seconds": 129.034,
+          "call_mean_seconds": 6.791,
+          "call_median_seconds": 6.469,
+          "call_max_seconds": 11.375,
+          "grading_total_seconds": 15.232,
+          "inputs": 209598,
+          "outputs": 4086,
+          "cached_inputs": 161792,
+          "usage_unreported": 0,
+          "reasons": {
+            "public_wrong_answer": 1,
+            "hidden_wrong_answer": 1
+          }
+        }
+      ],
+      "medium": [
+        {
+          "attempts": 22,
+          "passed": 22,
+          "rate": 1.0,
+          "hidden_passed": 110,
+          "hidden_executed": 110,
+          "call_total_seconds": 97.313,
+          "call_mean_seconds": 4.423,
+          "call_median_seconds": 3.828,
+          "call_max_seconds": 13.609,
+          "grading_total_seconds": 18.469,
+          "inputs": 242096,
+          "outputs": 1427,
+          "cached_inputs": 167168,
+          "usage_unreported": 0,
+          "reasons": {}
+        },
+        {
+          "attempts": 22,
+          "passed": 22,
+          "rate": 1.0,
+          "hidden_passed": 110,
+          "hidden_executed": 110,
+          "call_total_seconds": 98.376,
+          "call_mean_seconds": 4.472,
+          "call_median_seconds": 3.922,
+          "call_max_seconds": 14.297,
+          "grading_total_seconds": 18.092,
+          "inputs": 242088,
+          "outputs": 1487,
+          "cached_inputs": 182016,
+          "usage_unreported": 0,
+          "reasons": {}
+        }
+      ]
+    },
+    "category": {
+      "algorithm": [
+        {
+          "attempts": 10,
+          "passed": 10,
+          "rate": 1.0,
+          "hidden_passed": 50,
+          "hidden_executed": 50,
+          "call_total_seconds": 60.513,
+          "call_mean_seconds": 6.051,
+          "call_median_seconds": 5.539,
+          "call_max_seconds": 9.859,
+          "grading_total_seconds": 8.253,
+          "inputs": 110136,
+          "outputs": 1647,
+          "cached_inputs": 60672,
+          "usage_unreported": 0,
+          "reasons": {}
+        },
+        {
+          "attempts": 10,
+          "passed": 9,
+          "rate": 0.9,
+          "hidden_passed": 48,
+          "hidden_executed": 50,
+          "call_total_seconds": 54.455,
+          "call_mean_seconds": 5.446,
+          "call_median_seconds": 5.227,
+          "call_max_seconds": 8.047,
+          "grading_total_seconds": 7.936,
+          "inputs": 110154,
+          "outputs": 1472,
+          "cached_inputs": 91008,
+          "usage_unreported": 0,
+          "reasons": {
+            "public_wrong_answer": 1
+          }
+        }
+      ],
+      "boundary": [
+        {
+          "attempts": 10,
+          "passed": 10,
+          "rate": 1.0,
+          "hidden_passed": 50,
+          "hidden_executed": 50,
+          "call_total_seconds": 44.783,
+          "call_mean_seconds": 4.478,
+          "call_median_seconds": 3.907,
+          "call_max_seconds": 7.469,
+          "grading_total_seconds": 8.09,
+          "inputs": 110144,
+          "outputs": 839,
+          "cached_inputs": 55936,
+          "usage_unreported": 0,
+          "reasons": {}
+        },
+        {
+          "attempts": 10,
+          "passed": 10,
+          "rate": 1.0,
+          "hidden_passed": 50,
+          "hidden_executed": 50,
+          "call_total_seconds": 41.688,
+          "call_mean_seconds": 4.169,
+          "call_median_seconds": 3.672,
+          "call_max_seconds": 6.469,
+          "grading_total_seconds": 7.935,
+          "inputs": 110140,
+          "outputs": 847,
+          "cached_inputs": 80896,
+          "usage_unreported": 0,
+          "reasons": {}
+        }
+      ],
+      "logic": [
+        {
+          "attempts": 10,
+          "passed": 10,
+          "rate": 1.0,
+          "hidden_passed": 50,
+          "hidden_executed": 50,
+          "call_total_seconds": 52.328,
+          "call_mean_seconds": 5.233,
+          "call_median_seconds": 3.594,
+          "call_max_seconds": 13.609,
+          "grading_total_seconds": 8.28,
+          "inputs": 110023,
+          "outputs": 784,
+          "cached_inputs": 80896,
+          "usage_unreported": 0,
+          "reasons": {}
+        },
+        {
+          "attempts": 10,
+          "passed": 10,
+          "rate": 1.0,
+          "hidden_passed": 50,
+          "hidden_executed": 50,
+          "call_total_seconds": 42.784,
+          "call_mean_seconds": 4.278,
+          "call_median_seconds": 3.5,
+          "call_max_seconds": 6.469,
+          "grading_total_seconds": 8.404,
+          "inputs": 110017,
+          "outputs": 773,
+          "cached_inputs": 91008,
+          "usage_unreported": 0,
+          "reasons": {}
+        }
+      ],
+      "regression": [
+        {
+          "attempts": 10,
+          "passed": 10,
+          "rate": 1.0,
+          "hidden_passed": 50,
+          "hidden_executed": 50,
+          "call_total_seconds": 64.687,
+          "call_mean_seconds": 6.469,
+          "call_median_seconds": 4.649,
+          "call_max_seconds": 14.89,
+          "grading_total_seconds": 8.267,
+          "inputs": 110175,
+          "outputs": 939,
+          "cached_inputs": 60672,
+          "usage_unreported": 0,
+          "reasons": {}
+        },
+        {
+          "attempts": 10,
+          "passed": 9,
+          "rate": 0.9,
+          "hidden_passed": 49,
+          "hidden_executed": 50,
+          "call_total_seconds": 54.499,
+          "call_mean_seconds": 5.45,
+          "call_median_seconds": 4.312,
+          "call_max_seconds": 14.297,
+          "grading_total_seconds": 7.97,
+          "inputs": 110185,
+          "outputs": 978,
+          "cached_inputs": 60672,
+          "usage_unreported": 0,
+          "reasons": {
+            "public_wrong_answer": 1
+          }
+        }
+      ],
+      "runtime": [
+        {
+          "attempts": 10,
+          "passed": 9,
+          "rate": 0.9,
+          "hidden_passed": 47,
+          "hidden_executed": 50,
+          "call_total_seconds": 53.453,
+          "call_mean_seconds": 5.345,
+          "call_median_seconds": 4.204,
+          "call_max_seconds": 10.781,
+          "grading_total_seconds": 8.313,
+          "inputs": 110103,
+          "outputs": 1354,
+          "cached_inputs": 101120,
+          "usage_unreported": 0,
+          "reasons": {
+            "hidden_wrong_answer": 1
+          }
+        },
+        {
+          "attempts": 10,
+          "passed": 10,
+          "rate": 1.0,
+          "hidden_passed": 50,
+          "hidden_executed": 50,
+          "call_total_seconds": 54.547,
+          "call_mean_seconds": 5.455,
+          "call_median_seconds": 4.304,
+          "call_max_seconds": 11.375,
+          "grading_total_seconds": 8.094,
+          "inputs": 110093,
+          "outputs": 1300,
+          "cached_inputs": 101120,
+          "usage_unreported": 0,
+          "reasons": {}
+        }
+      ],
+      "syntax": [
+        {
+          "attempts": 10,
+          "passed": 9,
+          "rate": 0.9,
+          "hidden_passed": 49,
+          "hidden_executed": 50,
+          "call_total_seconds": 45.733,
+          "call_mean_seconds": 4.573,
+          "call_median_seconds": 3.671,
+          "call_max_seconds": 8.125,
+          "grading_total_seconds": 8.439,
+          "inputs": 110001,
+          "outputs": 953,
+          "cached_inputs": 76160,
+          "usage_unreported": 0,
+          "reasons": {
+            "hidden_wrong_answer": 1
+          }
+        },
+        {
+          "attempts": 10,
+          "passed": 9,
+          "rate": 0.9,
+          "hidden_passed": 49,
+          "hidden_executed": 50,
+          "call_total_seconds": 52.485,
+          "call_mean_seconds": 5.248,
+          "call_median_seconds": 4.593,
+          "call_max_seconds": 10.938,
+          "grading_total_seconds": 8.045,
+          "inputs": 110011,
+          "outputs": 1196,
+          "cached_inputs": 91008,
+          "usage_unreported": 0,
+          "reasons": {
+            "hidden_wrong_answer": 1
+          }
+        }
+      ]
+    }
+  },
+  "observed_balance_debits": {
+    "round_1": "0E-10",
+    "round_2": "0E-10"
+  },
+  "failures": [
+    {
+      "round": 1,
+      "task_id": "P50",
+      "category": "runtime",
+      "difficulty": "hard",
+      "reason": "hidden_wrong_answer",
+      "public": "pass",
+      "model_seconds": 8.578,
+      "hidden_passed": 2,
+      "hidden_executed": 5
+    },
+    {
+      "round": 1,
+      "task_id": "P20",
+      "category": "syntax",
+      "difficulty": "hard",
+      "reason": "hidden_wrong_answer",
+      "public": "pass",
+      "model_seconds": 8.125,
+      "hidden_passed": 4,
+      "hidden_executed": 5
+    },
+    {
+      "round": 2,
+      "task_id": "P44",
+      "category": "algorithm",
+      "difficulty": "hard",
+      "reason": "public_wrong_answer",
+      "public": "wrong_answer",
+      "model_seconds": 5.329,
+      "hidden_passed": 3,
+      "hidden_executed": 5
+    },
+    {
+      "round": 2,
+      "task_id": "P18",
+      "category": "syntax",
+      "difficulty": "hard",
+      "reason": "hidden_wrong_answer",
+      "public": "pass",
+      "model_seconds": 6.922,
+      "hidden_passed": 4,
+      "hidden_executed": 5
+    },
+    {
+      "round": 2,
+      "task_id": "P53",
+      "category": "regression",
+      "difficulty": "easy",
+      "reason": "public_wrong_answer",
+      "public": "wrong_answer",
+      "model_seconds": 3.578,
+      "hidden_passed": 4,
+      "hidden_executed": 5
+    }
+  ]
+}

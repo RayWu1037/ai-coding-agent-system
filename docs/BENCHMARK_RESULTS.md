@@ -26,3 +26,7 @@ Run with: `.\run_cli.bat --benchmark --benchmark-output reports\benchmarks.md`
 | `knowledge_base_good_fixture` | Validator correctly accepts a clean KB artifact (valid title, links, index). |
 | `knowledge_base_bad_fixture` | Validator correctly rejects a bad KB artifact (title drift, noisy concepts). |
 | `todo_fixture` | A file-based CLI-style workload (JSON read/write) executes correctly end-to-end. |
+
+## Codex CLI repair evaluation
+
+[GPT-5.6 Luna repair evaluation across 60 paired Python tasks](evaluations/luna-60/README.md).
